@@ -2,7 +2,7 @@
 
 Replication material for:
 
-> Buathong, W., Jitkamnuengsook, S., Pakakaew, T., & Jarupunphol, P.
+> Buathong, W., Jitkamnuengsook, S., Pakakeaw, T., & Jarupunphol, P.
 > *University students' acceptance, concerns, and use of generative artificial intelligence.*
 > Journal of Education and Learning (EduLearn).
 
@@ -30,6 +30,9 @@ is produced by the scripts in `src/` from the single data file in `data/`.
 pip install -r requirements.txt
 ./run_all.sh
 ```
+
+The scripts locate the data file themselves, so they run whether the repository
+keeps the `data/` and `src/` folders or holds every file in one directory.
 
 Results are written to `output/`. On an ordinary laptop the whole pipeline takes a
 few minutes; step 2 is the slowest because it estimates 231 polychoric correlations.
@@ -76,6 +79,15 @@ readable set uses a greedy filter, and greedy filters depend on processing order
 The order is fixed by sorting on lift, then confidence, then support, then a canonical
 alphabetical key of the itemset, under a stable sort, so the script returns identical
 output every time it is run.
+
+## How to cite
+
+If you use this material, please cite the paper above and the repository:
+
+> Buathong, W., Jitkamnuengsook, S., Pakakeaw, T., & Jarupunphol, P. (2026).
+> *Replication package: University students' acceptance, concerns, and use of
+> generative artificial intelligence* [Data set and code].
+> https://github.com/pjarupunphol/genai-acceptance
 
 ## Licence
 

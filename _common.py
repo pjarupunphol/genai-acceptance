@@ -2,8 +2,25 @@
 import os
 import pandas as pd
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, 'data', 'genai_acceptance_400.csv')
+HERE = os.path.dirname(os.path.abspath(__file__))
+CSV = 'genai_acceptance_400.csv'
+
+# The scripts run whether the repository keeps the data/ and src/ folders or
+# has everything in one directory (uploading through the GitHub web interface
+# flattens folders), so the data file is looked for in both layouts.
+_CANDIDATES = [
+    os.path.join(HERE, os.pardir, 'data', CSV),   # src/ alongside data/
+    os.path.join(HERE, 'data', CSV),              # scripts at the repository root
+    os.path.join(HERE, CSV),                      # everything in one directory
+]
+DATA = next((os.path.normpath(p) for p in _CANDIDATES if os.path.isfile(p)), None)
+if DATA is None:
+    raise FileNotFoundError(
+        f'{CSV} not found. Looked in:\n  ' +
+        '\n  '.join(os.path.normpath(p) for p in _CANDIDATES))
+
+ROOT = os.path.dirname(os.path.dirname(DATA)) if os.path.basename(
+    os.path.dirname(DATA)) == 'data' else os.path.dirname(DATA)
 OUT = os.path.join(ROOT, 'output')
 os.makedirs(OUT, exist_ok=True)
 
