@@ -26,7 +26,7 @@ df = load_clean()
 S = json.load(open(os.path.join(OUT, 'step1_results.json')))
 paths = {(p['predictor'], p['dependent']): p for p in S['paths']}
 R2OFF = {'PU': (-1.15, 0.10), 'PEOU': (0.95, 0.06), 'LCC': (-0.10, -0.04)}
-R2 = {'PEOU': .383, 'PU': .624, 'IQC': .403, 'LCC': .573, 'USE': .655}
+R2 = S['r_squared']
 
 INK, GREY, BLUE, GREEN = '#1A1A1A', '#9AA0A6', '#2E5090', '#2E7D54'
 

@@ -13,7 +13,7 @@ is produced by the scripts in `src/` from the single data file in `data/`.
 
 | Path | What it is |
 |---|---|
-| `data/genai_acceptance_400.csv` | The survey data: 400 respondents, 43 variables, no missing values |
+| `data/genai_acceptance_396.csv` | The survey data: 396 respondents, 43 variables, no missing values |
 | `data/demographic_summary.csv` | Aggregate demographic counts, as reported in Section 4.1 |
 | `CODEBOOK.md` | Every variable, its response options and its analysis coding |
 | `src/00_prepare_data.py` | Recodes the raw responses and computes construct scores |
@@ -41,16 +41,16 @@ few minutes; step 2 is the slowest because it estimates 231 polychoric correlati
 
 Checking a few values is the quickest way to confirm the pipeline ran correctly.
 
-- **Step 0** — construct means PEOU 4.534, PU 4.441, IQC 4.484, LCC 4.519, PR 4.588;
-  correlation between the two usage indicators .468
-- **Step 1** — Cronbach's alpha .803 to .923 for the five perception constructs and
-  .628 for usage; CFA fit CFI .903, TLI .884, RMSEA .077 [.071, .084], SRMR .050;
-  structural fit CFI .900, TLI .883, RMSEA .078 [.072, .084], SRMR .055;
-  ease of use to usage *B* = 0.632, *SE* = 0.077, *z* = 8.222, beta = .734
-- **Step 2** — polychoric/ULS fit CFI .987, TLI .985; ease of use to usage beta .728;
-  split outcomes beta .507 (frequency) and .583 (duration)
-- **Step 3** — 3,260 frequent itemsets, 77,411 rules, reduced to 3,220 unique itemsets
-  and then 105 structurally distinct rules; highest lift 5.44
+- **Step 0** — construct means PEOU 4.535, PU 4.442, IQC 4.484, LCC 4.528, PR 4.592;
+  correlation between the two usage indicators .469
+- **Step 1** — Cronbach's alpha .804 to .923 for the five perception constructs and
+  .629 for usage; CFA fit CFI .902, TLI .884, RMSEA .078 [.071, .084], SRMR .050;
+  structural fit CFI .899, TLI .882, RMSEA .078 [.072, .085], SRMR .056;
+  ease of use to usage *B* = 0.639, *SE* = 0.077, *z* = 8.333, beta = .732
+- **Step 2** — polychoric/ULS fit CFI .987, TLI .985; ease of use to usage beta .726;
+  split outcomes beta .510 (frequency) and .574 (duration)
+- **Step 3** — 3,256 frequent itemsets, 77,878 rules, reduced to 3,219 unique itemsets
+  and then 105 structurally distinct rules; highest lift 5.39
 - **Step 4** — three PNG figures in `output/figures/`
 
 ## Notes on the data
@@ -59,6 +59,11 @@ The survey was administered to students at one public university in southern Tha
 between 15 April and 30 July 2026, following approval by the university's Human
 Research Ethics Committee (certificate PKRU2569/07, study code SC2569/07, dated
 7 April 2026). Participation was voluntary and responses were anonymous.
+
+Of the 400 responses collected, four were excluded because the respondent reported
+an age below the study's 18-year eligibility threshold, leaving the 396 cases
+published here. This file is the analysed dataset, so it reproduces the manuscript
+exactly.
 
 Two columns in the authors' working file were removed before release: a row index,
 and the respondent's academic department. Several departments had only one or two

@@ -100,6 +100,15 @@ for _, r in paths.iterrows():
     print(f"  {r['rval']+'->'+r['lval']:16s} {B:8.3f} {se:7.3f} {z:7.3f} {p:8.3f} {beta:7.3f}"
           f"   [{B-1.959964*se:6.3f}, {B+1.959964*se:6.3f}]")
 res['paths'] = rows
+
+# explained variance for the endogenous constructs
+resid = ins[(ins['op'] == '~~') & (ins['lval'] == ins['rval']) & ins['lval'].isin(LATENT)]
+res['r_squared'] = {r['lval']: 1 - float(r['Est. Std']) for _, r in resid.iterrows()
+                    if r['lval'] != 'PR'}
+print('\n--- explained variance ---')
+for k, v in res['r_squared'].items():
+    print(f'  R2 {k:5s} = {v:.3f}')
+
 pd.DataFrame(rows).to_csv(os.path.join(OUT, 'table3_paths.csv'), index=False)
 json.dump(res, open(os.path.join(OUT, 'step1_results.json'), 'w'), indent=1)
 print(f'\nwrote {OUT}/table3_paths.csv and step1_results.json')

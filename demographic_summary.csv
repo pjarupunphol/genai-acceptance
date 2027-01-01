@@ -1,22 +1,21 @@
 variable,category,n,percent
-Gender,Female,223,55.75
-Gender,Male,177,44.25
-Age,18 - 20 years,224,56.0
-Age,21 - 23 years,154,38.5
-Age,Over 26 years,13,3.25
-Age,24 - 26 years,5,1.25
-Age,Under 18 years,4,1.0
-Education Level,Bachelor's Degree,385,96.25
-Education Level,Master's Degree,15,3.75
-Faculty,Management Science,151,37.75
-Faculty,Humanities and Social Sciences,108,27.0
-Faculty,Education,89,22.25
-Faculty,Science and Technology,47,11.75
-Faculty,Agricultural Technology,5,1.25
-Usage Frequency,2-3 times a week,113,28.25
-Usage Frequency,Daily,108,27.0
-Usage Frequency,1-2 times a month,96,24.0
-Usage Frequency,Once every few months,83,20.75
-Usage Duration,30 minutes - 1 hour,152,38.0
-Usage Duration,Less than 30 minutes,129,32.25
-Usage Duration,More than 1 hour,119,29.75
+Gender,Female,220,55.56
+Gender,Male,176,44.44
+Age,18 - 20 years,224,56.57
+Age,21 - 23 years,154,38.89
+Age,Over 26 years,13,3.28
+Age,24 - 26 years,5,1.26
+Education Level,Bachelor's Degree,381,96.21
+Education Level,Master's Degree,15,3.79
+Faculty,Management Science,150,37.88
+Faculty,Humanities and Social Sciences,106,26.77
+Faculty,Education,89,22.47
+Faculty,Science and Technology,46,11.62
+Faculty,Agricultural Technology,5,1.26
+Usage Frequency,2-3 times a week,113,28.54
+Usage Frequency,Daily,106,26.77
+Usage Frequency,1-2 times a month,95,23.99
+Usage Frequency,Once every few months,82,20.71
+Usage Duration,30 minutes - 1 hour,152,38.38
+Usage Duration,Less than 30 minutes,127,32.07
+Usage Duration,More than 1 hour,117,29.55

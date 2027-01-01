@@ -3,7 +3,7 @@ import os
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CSV = 'genai_acceptance_400.csv'
+CSV = 'genai_acceptance_396.csv'
 
 # The scripts run whether the repository keeps the data/ and src/ folders or
 # has everything in one directory (uploading through the GitHub web interface
